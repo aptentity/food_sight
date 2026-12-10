@@ -1,0 +1,192 @@
+[
+  {
+    "id": "gluten",
+    "name": "麸质",
+    "aliases": ["谷蛋白", "面筋"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示：小麦、大麦、黑麦及其制品。乳糜泻患者需完全避免",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "wheat",
+    "name": "小麦",
+    "aliases": ["面粉", "全麦", "麦类"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "麸质主要来源，GB 7718-2025 强制标示",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "dairy",
+    "name": "乳制品",
+    "aliases": ["羊奶", "酸奶", "奶酪", "奶油"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示。牛奶蛋白过敏是婴幼儿最常见过敏之一",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "eggs",
+    "name": "蛋类",
+    "aliases": ["鸡蛋", "鸭蛋", "鹅蛋", "鹌鹑蛋", "蛋黄", "蛋清"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示。蛋过敏常见于婴幼儿",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "soy",
+    "name": "大豆",
+    "aliases": ["黄豆", "大豆制品"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "peanuts",
+    "name": "花生",
+    "aliases": ["花生仁"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示。花生过敏可能引起严重过敏反应",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory", "anaphylaxis_risk"]
+  },
+  {
+    "id": "tree_nuts",
+    "name": "坚果类",
+    "aliases": ["杏仁", "榛子", "核桃", "腰果", "开心果", "巴西坚果", "夏威夷果"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示（2025 版从「坚果」扩展为「树坚果」明确清单）",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory", "anaphylaxis_risk"]
+  },
+  {
+    "id": "fish",
+    "name": "鱼类",
+    "aliases": ["鱼肉", "鱼片", "鱼糜"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "crustaceans",
+    "name": "甲壳类",
+    "aliases": ["虾", "蟹", "龙虾"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory"]
+  },
+  {
+    "id": "mollusks",
+    "name": "贝类",
+    "aliases": ["扇贝", "牡蛎", "贻贝"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 新增强制标示（2025 版从甲壳类扩展）",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory", "gb7718_2025_new"]
+  },
+  {
+    "id": "sesame",
+    "name": "芝麻",
+    "aliases": ["白芝麻", "黑芝麻", "芝麻油"],
+    "functionCategory": ["过敏原"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 新增强制标示项目",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory", "gb7718_2025_new"]
+  },
+  {
+    "id": "sulfites",
+    "name": "亚硫酸盐",
+    "aliases": ["二氧化硫", "焦亚硫酸钠", "亚硫酸钠"],
+    "functionCategory": ["过敏原", "防腐剂"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 7718-2025 强制标示（含量 >10mg/kg 时）。哮喘患者可能敏感",
+    "isAllergen": true,
+    "flags": ["gb7718_mandatory", "asthma_trigger"]
+  },
+  {
+    "id": "nitrates",
+    "name": "硝酸盐",
+    "aliases": ["硝酸钠", "硝酸钾"],
+    "functionCategory": ["食品添加剂（暂未分类）"],
+    "evidenceLevel": "C",
+    "kidNote": "肉类防腐剂，可转化为亚硝胺。GB 2760 限量使用",
+    "isAllergen": false,
+    "flags": ["nitrosamine_risk"]
+  },
+  {
+    "id": "nitrites",
+    "name": "亚硝酸盐",
+    "aliases": ["亚硝酸钠", "亚硝酸钾"],
+    "functionCategory": ["食品添加剂（暂未分类）"],
+    "evidenceLevel": "C",
+    "kidNote": "肉类发色剂/防腐剂，过量摄入可能导致高铁血红蛋白血症",
+    "isAllergen": false,
+    "flags": ["nitrosamine_risk", "methemoglobinemia"]
+  },
+  {
+    "id": "artificial_flavors",
+    "name": "食用香精",
+    "aliases": ["香料", "天然香精", "合成香精", "食用香味料"],
+    "functionCategory": ["香精香料"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 2760 附录 B 允许清单。合成香精通常不标注具体成分，只用「食用香精」",
+    "isAllergen": false,
+    "flags": ["undeclared_components"]
+  },
+  {
+    "id": "soy_lecithin",
+    "name": "大豆磷脂",
+    "aliases": ["卵磷脂", "大豆卵磷脂"],
+    "functionCategory": ["复合配料"],
+    "evidenceLevel": "C",
+    "kidNote": "大豆提取物，少量残留蛋白可能触发大豆过敏",
+    "isAllergen": true,
+    "flags": ["soy_allergen", "cross_contamination_risk"]
+  },
+  {
+    "id": "emulsifier_yellow",
+    "name": "乳化剂（复合）",
+    "aliases": [],
+    "functionCategory": ["复合配料"],
+    "evidenceLevel": "C",
+    "kidNote": "复合配料需按 GB 7718 展开各成分，否则按占比最高的配料命名",
+    "isAllergen": false,
+    "flags": ["requires_expansion"]
+  },
+  {
+    "id": "vitamin_mix",
+    "name": "维生素预混料",
+    "aliases": ["复合维生素", "多种维生素"],
+    "functionCategory": ["营养强化剂（复合）"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 14880 允许强化的营养物质清单内的复配",
+    "isAllergen": false,
+    "flags": []
+  },
+  {
+    "id": "mineral_mix",
+    "name": "矿物质预混料",
+    "aliases": ["复合矿物质"],
+    "functionCategory": ["营养强化剂（复合）"],
+    "evidenceLevel": "C",
+    "kidNote": "GB 14880 允许强化的矿物质清单内的复配",
+    "isAllergen": false,
+    "flags": []
+  }
+]

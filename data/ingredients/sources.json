@@ -1,0 +1,302 @@
+[
+  {
+    "id": "sucrose",
+    "name": "蔗糖",
+    "aliases": ["白砂糖", "白糖", "绵白糖", "精制白砂糖"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "最主要的添加糖来源，空热量",
+    "isAllergen": false,
+    "flags": ["added_sugar"]
+  },
+  {
+    "id": "hfcs",
+    "name": "果葡糖浆",
+    "aliases": ["高果糖糖浆", "HFCS", "葡萄糖果葡糖浆"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "玉米淀粉水解产物，果糖含量 42-55%，饮料和零食中常用",
+    "isAllergen": false,
+    "flags": ["added_sugar", "high_fructose"]
+  },
+  {
+    "id": "glucose",
+    "name": "葡萄糖",
+    "aliases": ["D-葡萄糖", "右旋糖"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "单糖，GI 值高，快速升糖",
+    "isAllergen": false,
+    "flags": ["added_sugar", "high_gi"]
+  },
+  {
+    "id": "fructose",
+    "name": "果糖",
+    "aliases": ["D-果糖", "左旋糖"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "单糖，主要在肝脏代谢，过量可能导致脂肪肝",
+    "isAllergen": false,
+    "flags": ["added_sugar"]
+  },
+  {
+    "id": "maltose",
+    "name": "麦芽糖",
+    "aliases": ["饴糖"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "双糖，由两个葡萄糖组成，GI 值高",
+    "isAllergen": false,
+    "flags": ["added_sugar", "high_gi"]
+  },
+  {
+    "id": "maltitol_syrup",
+    "name": "麦芽糖浆",
+    "aliases": ["高麦芽糖浆"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "淀粉水解产物，麦芽糖含量 ≥50%，GI 值高",
+    "isAllergen": false,
+    "flags": ["added_sugar", "high_gi"]
+  },
+  {
+    "id": "concentrated_fruit_juice",
+    "name": "浓缩果汁",
+    "aliases": ["还原果汁", "果汁浓缩液"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "虽然来自水果，但浓缩后糖浓度与糖浆相当，配料表中靠前提示实际是糖源",
+    "isAllergen": false,
+    "flags": ["added_sugar", "hidden_sugar"]
+  },
+  {
+    "id": "honey",
+    "name": "蜂蜜",
+    "aliases": [],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "天然糖源，但仍是添加糖。1 岁以下婴儿禁用（肉毒杆菌风险）",
+    "isAllergen": false,
+    "flags": ["added_sugar", "infant_restriction"]
+  },
+  {
+    "id": "dextrose",
+    "name": "葡萄糖浆",
+    "aliases": ["淀粉糖浆", "玉米糖浆"],
+    "functionCategory": ["原料", "糖源"],
+    "evidenceLevel": "C",
+    "kidNote": "淀粉水解产物，葡萄糖为主，GI 值极高",
+    "isAllergen": false,
+    "flags": ["added_sugar", "high_gi"]
+  },
+  {
+    "id": "lactose",
+    "name": "乳糖",
+    "aliases": ["奶糖"],
+    "functionCategory": ["原料"],
+    "evidenceLevel": "C",
+    "kidNote": "乳制品中天然存在的双糖，不属于添加糖",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "hydrogenated_vegetable_oil",
+    "name": "氢化植物油",
+    "aliases": ["氢化油", "植物奶油", "植物黄油"],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "A",
+    "kidNote": "部分氢化产生反式脂肪。配料含氢化油 + 营养表反式脂肪标 0 → 打标签",
+    "isAllergen": false,
+    "flags": ["trans_fat_source"]
+  },
+  {
+    "id": "partially_hydrogenated_oil",
+    "name": "部分氢化植物油",
+    "aliases": ["部分氢化油"],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "A",
+    "kidNote": "明确的反式脂肪来源，比完全氢化危害大",
+    "isAllergen": false,
+    "flags": ["trans_fat_source", "partial_hydrogenation"]
+  },
+  {
+    "id": "palm_oil",
+    "name": "棕榈油",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "热带植物油，饱和脂肪含量高（约 50%），常用于油炸食品",
+    "isAllergen": false,
+    "flags": ["high_saturated_fat"]
+  },
+  {
+    "id": "palm_kernel_oil",
+    "name": "棕榈仁油",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "椰子油类似，饱和脂肪含量极高（约 80%）",
+    "isAllergen": false,
+    "flags": ["high_saturated_fat"]
+  },
+  {
+    "id": "coconut_oil",
+    "name": "椰子油",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "饱和脂肪含量最高的常见植物油（~92%）",
+    "isAllergen": false,
+    "flags": ["high_saturated_fat"]
+  },
+  {
+    "id": "soybean_oil",
+    "name": "大豆油",
+    "aliases": ["豆油"],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "不饱和脂肪为主，营养较好",
+    "isAllergen": true,
+    "flags": ["soy_allergen"]
+  },
+  {
+    "id": "canola_oil",
+    "name": "菜籽油",
+    "aliases": ["芥花油", "菜油"],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "不饱和脂肪为主，营养较好",
+    "isAllergen": false,
+    "flags": []
+  },
+  {
+    "id": "sunflower_oil",
+    "name": "葵花籽油",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "不饱和脂肪为主",
+    "isAllergen": false,
+    "flags": []
+  },
+  {
+    "id": "rapeseed_oil",
+    "name": "棉籽油",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "不饱和脂肪为主",
+    "isAllergen": false,
+    "flags": []
+  },
+  {
+    "id": "milk",
+    "name": "牛奶",
+    "aliases": ["鲜奶", "生牛乳"],
+    "functionCategory": ["原料", "乳制品"],
+    "evidenceLevel": "C",
+    "kidNote": "优质蛋白和钙来源，含乳糖",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "whole_milk_powder",
+    "name": "全脂奶粉",
+    "aliases": ["全乳奶粉"],
+    "functionCategory": ["原料", "乳制品"],
+    "evidenceLevel": "C",
+    "kidNote": "脱去水分的全脂牛奶，脂肪含量约 26%",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "skim_milk_powder",
+    "name": "脱脂奶粉",
+    "aliases": ["脱脂乳粉"],
+    "functionCategory": ["原料", "乳制品"],
+    "evidenceLevel": "C",
+    "kidNote": "脂肪含量 ≤1.5% 的奶粉",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "whey_powder",
+    "name": "乳清粉",
+    "aliases": ["乳清蛋白粉", "脱盐乳清粉"],
+    "functionCategory": ["原料", "乳制品"],
+    "evidenceLevel": "C",
+    "kidNote": "奶酪生产副产物，富含乳清蛋白",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "cream",
+    "name": "稀奶油",
+    "aliases": ["淡奶油", "light cream"],
+    "functionCategory": ["原料", "乳制品"],
+    "evidenceLevel": "C",
+    "kidNote": "牛奶中脂肪上浮后撇取的部分，脂肪含量约 30-36%",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "vegetable_cream",
+    "name": "植脂末",
+    "aliases": ["奶精", "植脂奶油粉"],
+    "functionCategory": ["原料", "乳制品替代"],
+    "evidenceLevel": "C",
+    "kidNote": "氢化植物油 + 酪蛋白酸钠（乳制品），咖啡伴侣和奶茶常用。需检查是否含反式脂肪",
+    "isAllergen": true,
+    "flags": ["dairy_allergen", "may_contain_trans_fat"]
+  },
+  {
+    "id": "casein_sodium",
+    "name": "酪蛋白酸钠",
+    "aliases": ["酪朊酸钠"],
+    "functionCategory": ["原料", "乳制品衍生物"],
+    "evidenceLevel": "C",
+    "kidNote": "乳制品衍生物，食品级乳化剂/稳定剂",
+    "isAllergen": true,
+    "flags": ["dairy_allergen"]
+  },
+  {
+    "id": "cocoa_powder",
+    "name": "可可粉",
+    "aliases": ["可可原料"],
+    "functionCategory": ["原料"],
+    "evidenceLevel": "C",
+    "kidNote": "含可可碱（轻度兴奋剂），儿童食品需注意摄入量",
+    "isAllergen": false,
+    "flags": ["contains_theobromine"]
+  },
+  {
+    "id": "cocoa_butter",
+    "name": "可可脂",
+    "aliases": [],
+    "functionCategory": ["原料", "油脂"],
+    "evidenceLevel": "C",
+    "kidNote": "从可可豆提取的植物脂肪，巧克力的主要成分",
+    "isAllergen": false,
+    "flags": []
+  },
+  {
+    "id": "coffee_beans",
+    "name": "咖啡",
+    "aliases": ["咖啡豆", "咖啡粉", "速溶咖啡"],
+    "functionCategory": ["原料"],
+    "evidenceLevel": "C",
+    "kidNote": "含咖啡因，儿童食品不建议添加",
+    "isAllergen": false,
+    "flags": ["caffeine_source", "child_restriction"]
+  },
+  {
+    "id": "tea",
+    "name": "茶叶",
+    "aliases": ["红茶", "绿茶", "乌龙茶", "普洱茶"],
+    "functionCategory": ["原料"],
+    "evidenceLevel": "C",
+    "kidNote": "含咖啡因和茶碱，儿童食品不建议添加",
+    "isAllergen": false,
+    "flags": ["caffeine_source", "child_restriction"]
+  }
+]

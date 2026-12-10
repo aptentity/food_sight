@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Food Ingredient Dictionary Entry",
+  "type": "object",
+  "required": ["id", "name", "functionCategory", "evidenceLevel"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "唯一标识符，小写+下划线",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "name": {
+      "type": "string",
+      "description": "标准中文名称"
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "中文别名列表"
+    },
+    "ins": {
+      "type": ["integer", "string"],
+      "description": "INS 号（国际编号系统），带字母亚型用字符串（如 160b、150a），-1 表示无"
+    },
+    "cns": {
+      "type": "string",
+      "description": "CNS 号（中国食品添加剂分类与代码）"
+    },
+    "functionCategory": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "甜味剂", "防腐剂", "着色剂", "抗氧化剂", "增稠剂", "稳定剂",
+          "乳化剂", "酸度调节剂", "膨松剂", "增味剂", "营养强化剂",
+          "原料", "糖源", "油脂", "乳制品", "过敏原", "香精香料",
+          "复合配料", "食品添加剂（暂未分类）"
+        ]
+      }
+    },
+    "evidenceLevel": {
+      "type": "string",
+      "enum": ["A", "B", "C"],
+      "description": "A=明确证据驱动结论档, B=争议/标签级别, C=仅说明"
+    },
+    "adi": {
+      "type": "string",
+      "description": "每日允许摄入量，含来源说明"
+    },
+    "kidNote": {
+      "type": "string",
+      "description": "儿童相关事实性说明，不写结论"
+    },
+    "isAllergen": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否为过敏原"
+    },
+    "flags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "特征标签（sodium_source, added_sugar, trans_fat_source 等）"
+    }
+  },
+  "additionalProperties": false
+}
