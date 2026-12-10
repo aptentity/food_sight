@@ -1,0 +1,24 @@
+# 标准 PDF 原文（存云端大文件，仓库只保留 manifest.json 记录来源）
+docs/standards/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 构建产物
+dist/
+build/
+
+# 环境变量
+.env

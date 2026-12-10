@@ -1,0 +1,53 @@
+{
+  "generated": "2026-12-10",
+  "files": [
+    {
+      "filename": "GB 2760-2024 食品添加剂使用标准.pdf",
+      "sha256": "16510a1bb9123d7b9a8657823450a2656701297690f905a1384a80d9489f3083",
+      "size_bytes": 2603320,
+      "download_source": "http://jckspj.customs.gov.cn/spj/fileDir/resource/cms/article/4576776/6002261/2024072508441164508.pdf",
+      "publish_date": "2024-07-25",
+      "hosted_by": "海关总署进出口食品安全局"
+    },
+    {
+      "filename": "GB 28050-2025 预包装食品营养标签通则.pdf",
+      "sha256": "3be29c0313fcfb2a263dc69641a349207cb299b893eded8c4fbbbc57e6119a01",
+      "size_bytes": 422269,
+      "download_source": "http://www.guanyun.gov.cn:8112/gyxzf/upload/8fe3cd1d-246b-4a88-95f4-d34e409ff051.pdf",
+      "publish_date": "2025-03-16",
+      "hosted_by": "国家卫健委/灌云县政府网"
+    },
+    {
+      "filename": "GB 28050-2011 预包装食品营养标签通则.pdf",
+      "sha256": "2a0ee4774b472045b5f25e77479b549790babaa6a5f092020060a40edf2d03d5",
+      "size_bytes": 453006,
+      "download_source": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2013/06/20130605104041625.pdf",
+      "publish_date": "2013-06-05",
+      "hosted_by": "国家卫健委"
+    },
+    {
+      "filename": "GB 7718-2025 预包装食品标签通则.pdf",
+      "sha256": "8fc5a1ed7afecc5a684909bd1782165e1d56674cb081eacc251b01bebc3be5d0",
+      "size_bytes": 367689,
+      "download_source": "http://jckspj.customs.gov.cn/spj/fileDir/resource/cms/article/4576934/4645600/2025040718120451336.pdf",
+      "publish_date": "2025-03-16",
+      "hosted_by": "海关总署进出口食品安全局"
+    },
+    {
+      "filename": "GB 14880-2012 食品营养强化剂使用标准.pdf",
+      "sha256": "0bc1e0d6e35e4b677579c5600330e85b5a826a38bb14bc4ff0bd06f472e1bc3c",
+      "size_bytes": 755832,
+      "download_source": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2013/06/20130605103746593.pdf",
+      "publish_date": "2013-06-05",
+      "hosted_by": "国家卫健委"
+    },
+    {
+      "filename": "WS-T 464-2015 食物成分数据表达规范.pdf",
+      "sha256": "dd15c15334ce80b94eec05e4e192e15ab7bcd7955e61ee2c9bc80e799d686ab8",
+      "size_bytes": 428411,
+      "download_source": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150508163919853.pdf",
+      "publish_date": "2015-05-08",
+      "hosted_by": "国家卫健委"
+    }
+  ]
+}
