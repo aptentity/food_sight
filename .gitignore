@@ -22,3 +22,7 @@ build/
 
 # 环境变量
 .env
+
+# Trae 工具产物
+.trae-html-share-packages/
+.screenshots/
