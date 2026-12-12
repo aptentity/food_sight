@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ingredient List Classification Result",
+  "description": "配料表成分分类结果。仅描述成分的品类与性质，不产出健康结论。",
+  "type": "object",
+  "required": ["rawText", "items"],
+  "properties": {
+    "rawText": {
+      "type": "string",
+      "description": "原始配料表文本"
+    },
+    "items": {
+      "type": "array",
+      "description": "逐个成分的分类结果，顺序与配料表一致",
+      "items": {
+        "type": "object",
+        "required": ["index", "rawName", "matched", "category"],
+        "properties": {
+          "index": {
+            "type": "integer",
+            "description": "在配料表中的序号（从 1 开始），体现递减顺序"
+          },
+          "rawName": {
+            "type": "string",
+            "description": "配料表上的原始写法"
+          },
+          "matched": {
+            "type": "boolean",
+            "description": "是否命中词典"
+          },
+          "canonicalId": {
+            "type": ["string", "null"],
+            "description": "命中时的词典条目 id，未命中为 null"
+          },
+          "canonicalName": {
+            "type": ["string", "null"],
+            "description": "命中时的标准名称，未命中为 null"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "原料",
+              "食品添加剂",
+              "过敏原",
+              "复合配料",
+              "未识别"
+            ],
+            "description": "一级分类：品类归属"
+          },
+          "functionCategories": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "二级分类：GB 2760 附录 D 功能类别（原文表述）"
+          },
+          "flags": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "三级分类：性质特征标签（钠源、添加糖、人工色素等）"
+          },
+          "isAllergen": {
+            "type": "boolean",
+            "description": "是否为致敏物质（GB 7718-2025 4.12）"
+          },
+          "evidenceLevel": {
+            "type": ["string", "null"],
+            "enum": ["A", "B", "C", null],
+            "description": "词典条目的证据等级；未命中为 null"
+          },
+          "matchType": {
+            "type": "string",
+            "enum": ["alias", "canonical", "ins", "contains", "none"],
+            "description": "匹配方式，供排查召回质量"
+          },
+          "note": {
+            "type": ["string", "null"],
+            "description": "需要提示的情况，如复合配料需展开、配料量≤2% 顺序不严格"
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "description": "分类汇总统计",
+      "properties": {
+        "total": { "type": "integer" },
+        "matched": { "type": "integer" },
+        "unmatched": { "type": "integer" },
+        "byCategory": {
+          "type": "object",
+          "description": "一级分类计数",
+          "additionalProperties": { "type": "integer" }
+        },
+        "byFunctionCategory": {
+          "type": "object",
+          "description": "功能分类计数",
+          "additionalProperties": { "type": "integer" }
+        },
+        "allergens": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "命中的致敏物质标准名"
+        },
+        "flags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "出现的特征标签（去重）"
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
